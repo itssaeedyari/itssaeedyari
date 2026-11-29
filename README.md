@@ -20,8 +20,9 @@ At Ronexer I work on ClearSettlePay, a multi-tenant payment aggregator (Pay-In/P
 
 #### Projects
 
-- [DoctorPay](https://doctorpay.ir): a Care Now, Pay Later platform for medical payments. As a freelancer I wrote most of its merchant module in Go (Kratos): 30+ gRPC/REST endpoints, contract-first in Protocol Buffers.
-- [Moshaverline](https://moshaverline.com): an online consulting platform. As a freelancer I planned and ran its upgrade from Laravel 6 to 8 and restructured its MariaDB data access.
+- [PCI DSS MCP server](https://github.com/itssaeedyari/mcp-server-pci-dss-compliance-assistant) (open source): an offline PCI DSS v4.0.1 lookup and code, config and payment-page checks for AI assistants. [Announcement](https://saeedyari.com/blog/open-source-pci-dss-mcp-server).
+- [DoctorPay](https://doctorpay.ir) (freelance): a Care Now, Pay Later platform. I wrote most of its Go (Kratos) merchant module: 30+ gRPC/REST endpoints, contract-first in Protocol Buffers.
+- [Moshaverline](https://moshaverline.com) (freelance): upgraded the consulting platform from Laravel 6 to 8 and restructured its MariaDB data access.
 
 #### How I work
 
