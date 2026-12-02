@@ -1,8 +1,7 @@
 <h1 align="left">Hi, I'm Saeed Yari</h1>
 
 <p align="left">
-  <b>Senior Software Engineer · Backend &amp; DevOps · Payments</b><br>
-  Tehran, Iran · Open to relocation to Europe
+  <b>Senior Software Engineer · Backend &amp; DevOps · Payments</b>
 </p>
 
 <p align="left">
