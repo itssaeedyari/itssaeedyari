@@ -95,7 +95,12 @@
 <table>
   <tr>
     <td><b><a href="https://github.com/itssaeedyari/mcp-server-pci-dss-compliance-assistant">PCI DSS MCP Server</a></b></td>
-    <td>MCP server that gives AI assistants a PCI DSS v4.0.1 lookup built locally from your own copy of the standard, plus static checks for code, infrastructure config and payment pages. 11 read-only tools, offline, card numbers and secrets masked in every result. <a href="https://saeedyari.com/blog/open-source-pci-dss-mcp-server">Announcement</a></td>
+    <td>MCP server that gives AI assistants a PCI DSS v4.0.1 lookup built locally from your own copy of the standard, plus static checks for code, infrastructure config and payment pages. 11 read-only tools, offline, card numbers and secrets masked in every result, OWASP ASVS IDs on every finding they apply to. Installs with <code>uvx</code>. <a href="https://saeedyari.com/blog/open-source-pci-dss-mcp-server">Announcement</a></td>
+    <td>Python, MCP, Docker</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/itssaeedyari/mcp-server-asvs-security-assistant">OWASP ASVS MCP Server</a></b></td>
+    <td>MCP server that brings OWASP ASVS 5.0.0 into AI assistants: lookups and plain-language search over all 345 requirements, level checklists, and security checks for code, HTTP headers, nginx and whole projects. 7 read-only tools, the standard bundled, and one combined review with the PCI DSS server. <a href="https://saeedyari.com/blog/open-source-owasp-asvs-mcp-server">Announcement</a></td>
     <td>Python, MCP, Docker</td>
   </tr>
 </table>
@@ -139,7 +144,7 @@
 <p align="left">
   🔹 Taking ClearSettlePay from pre-launch to production<br>
   🔹 Integrating its second PSP with a per-product webhook design<br>
-  🔹 Next for the MCP server: syntax-tree analysis, SARIF export and exact SAQ checklists<br>
+  🔹 Maintaining two open-source MCP servers, for PCI DSS and OWASP ASVS, that work as one<br>
   🔹 Writing about PCI DSS and OWASP ASVS for engineers on <a href="https://saeedyari.com/blog">my blog</a>
 </p>
 
