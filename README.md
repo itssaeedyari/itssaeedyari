@@ -103,6 +103,11 @@
     <td>MCP server that brings OWASP ASVS 5.0.0 into AI assistants: lookups and plain-language search over all 345 requirements, level checklists, and security checks for code, HTTP headers, nginx and whole projects. 7 read-only tools, the standard bundled, and one combined review with the PCI DSS server. <a href="https://saeedyari.com/blog/open-source-owasp-asvs-mcp-server">Announcement</a></td>
     <td>Python, MCP, Docker</td>
   </tr>
+  <tr>
+    <td><b><a href="https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant">Privacy Compliance MCP Server</a></b></td>
+    <td>MCP server that gives AI assistants the data privacy rules of 70 jurisdictions, from GDPR and CCPA to LGPD, PIPL and DPDP: obligations by country or US state, consent-banner rules, cross-border transfer checks and the strictest common bar for a multi-region launch. 4 read-only tools, every value from a registry that cites its official sources. <a href="https://saeedyari.com/blog/open-source-privacy-compliance-mcp-server">Announcement</a></td>
+    <td>Python, MCP, Docker</td>
+  </tr>
 </table>
 
 ---
@@ -144,7 +149,7 @@
 <p align="left">
   🔹 Taking ClearSettlePay from pre-launch to production<br>
   🔹 Integrating its second PSP with a per-product webhook design<br>
-  🔹 Maintaining two open-source MCP servers, for PCI DSS and OWASP ASVS, that work as one<br>
+  🔹 Maintaining three open-source MCP servers, for PCI DSS, OWASP ASVS and data privacy law<br>
   🔹 Writing about PCI DSS and OWASP ASVS for engineers on <a href="https://saeedyari.com/blog">my blog</a>
 </p>
 
