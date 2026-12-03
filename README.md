@@ -177,7 +177,7 @@
 <h2 align="left">Let's Talk</h2>
 
 <p align="left">
-  I'm looking for senior backend or team lead roles on payment, fintech or other high-load platforms in Europe.
+  I'm looking for senior backend or team lead roles on payment, fintech or other high-load platforms: relocation to Europe, or remote B2B contracts across the EU, the UAE, Armenia and Türkiye.
 </p>
 
 <p align="left">
