@@ -1,7 +1,7 @@
 <h1 align="left">Hi, I'm Saeed Yari</h1>
 
 <p align="left">
-  <b>Senior Software Engineer · Backend &amp; DevOps · Payments</b>
+  <b>Senior Product Engineer</b>
 </p>
 
 <p align="left">
@@ -20,7 +20,7 @@
 <h2 align="left">About Me</h2>
 
 <p align="left">
-  I'm <b>Saeed</b>, a senior software engineer with 8 years of experience, most of it in <b>payments and fintech</b>.
+  I'm <b>Saeed</b>, a senior product engineer with 8 years of experience, most of it in <b>payments and fintech</b>.
 </p>
 
 <p align="left">
@@ -177,7 +177,7 @@
 <h2 align="left">Let's Talk</h2>
 
 <p align="left">
-  I'm looking for senior backend or team lead roles on payment, fintech or other high-load platforms: relocation to Europe, or remote B2B contracts across the EU, the UAE, Armenia and Türkiye.
+  I'm looking for senior product, backend or team lead roles on payment, fintech or other high-load platforms: relocation to Europe, or remote B2B contracts across the EU, the UAE, Armenia and Türkiye.
 </p>
 
 <p align="left">
